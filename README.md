@@ -9,7 +9,7 @@ RESTful API สำหรับ User Management System
 
 ### 1. Clone repository
 ```bash
-git clone <repo-url>
+git clone https://github.com/PhattaradanaiKru/backend_developer_test_Nodejs
 cd user-management-system
 ```
 
